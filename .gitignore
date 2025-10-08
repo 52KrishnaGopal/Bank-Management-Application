@@ -1,0 +1,22 @@
+# Maven build
+/target/
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Build output
+/bin/
+/build/
+
+# System files
+.DS_Store
+Thumbs.db
